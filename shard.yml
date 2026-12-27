@@ -1,0 +1,10 @@
+name: ara4910
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Interior Color Planner — Local interior color planner with goals, tasks, deadlines and on-device reminders (ARA 4910, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4910:
+    main: src/main.cr
